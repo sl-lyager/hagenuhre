@@ -1,33 +1,36 @@
-const carousel = document.querySelector(".carousel");
 
 const slides = document.querySelectorAll(".carousel_slide");
 
-const prvBtn = document.querySelector(".prev");
-const nextBtn = document.querySelector(".next");
+const prevBtn = document.querySelector(".carousel-btn.prev");
+const nextBtn = document.querySelector(".carousel-btn.next");
+
+const caption = document.querySelector(".carousel_caption");
 
 let currentSlide = 0;
 
 function showSlide(){
-    slides.forEach((slide,index)=>{
-        slide.style.display=index=== currentSlides ? "block":"none";
+
+    slides.forEach(slide=>{
+        slide.classList.remove("active","prev","next");
     });
+
+    let prevSlide=(currentSlide - 1 + slides.length)% slides.length;
+    let nextSlide=(currentSlide + 1)% slides.length;
+
+    slides[currentSlide].classList.add("active");
+    slides[prevSlide].classList.add("prev");
+    slides[nextSlide].classList.add("next");
+
+    caption.textContent=slides[currentSlide].dataset.caption;
 }
 
-nextBtn.addEventListener("click", function(){
-    currentSlide++;
-    if(currentSlide>=slides.length){
-        currentSlide=0;
-    }
+nextBtn.addEventListener("click",function(){
+    currentSlide=(currentSlide+1)% slides.length;
     showSlide();
 });
 
 prevBtn.addEventListener("click",function(){
-    currentSlide--;
-
-    if(currentSlide<0){
-        currentSlide= slides.lenght -1;
-    }
+    currentSlide=(currentSlide -1+ slides.length) % slides.length;
     showSlide();
 });
-
 showSlide();

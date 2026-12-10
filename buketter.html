@@ -12,44 +12,129 @@
 
 <body>
     <header>
-        <nav>
-            <ul class="nav-left">
-                <li><a href="Index.html">Forside</a></li>
-                <li><a href="buketter.html">Buketter</a></li>
-            </ul>
-
-            <a href="Index.html" class="logo">LOGO</a>
-
-            <ul class="nav-right">
-                <li><a href="maerkedage.html">Mærkedage</a></li>
-                <li><a href="omos.html">Om os</a></li>
-                <li><a href="minkonto.html">Min konto</a></li>
-            </ul>
-
+        <nav class="nav-left">
+            <a href="Index.html">Forside</a>
+            <a href="buketter.html">Buketter</a>
+            <a href="maerkedage.html">Mærkedage</a>
         </nav>
 
+        <a href="Index.html" class="logo">
+            <img src="https://placehold.co/450x100" alt="Logo">
+        </a>
+
+        <nav class="nav-right">
+
+            <a href="omos.html">Om os</a>
+            <a href="minkonto.html">Min konto</a>
+            <a href="#" class="cart_icon">
+                <img src="https://placehold.co/50x50" alt="Indkøbskurv">
+            </a>
+        </nav>
     </header>
 
     <main>
 
-        <section class="grid_1">
+        <section class="category_section">
+            <nav class="category_nav"><a href="#">Alle buketter</a>
+                <a href="#">Efter farve</a>
+                <a href="#">Efter anledning</a>
+                <a href="#">Efter blomstertype</a>
+            </nav>
+
+            <div class="search_box">
+                <input type="search" placeholder="Søg efter buketter..." id="searchInput">
+                <button type="button">
+                    <img src="https://placehold.co/20x20" alt="Søg">
+                </button>
+            </div>
+        </section>
+
+
+        <section class="prodduct_grid">
+            <div>
+                <img src="/imgs/bukket-1.webp" alt="Buketter" class="buketter">
+                <p>Bukket</p>
+                <p>Pris</p>
+            </div>
+            <div>
+                <img src="/imgs/bukket-2.webp" alt="Buketter" class="buketter">
+                <p>Bukket</p>
+                <p>Pris</p>
+            </div>
+            <div>
+                <img src="/imgs/bukket-3.webp" alt="Buketter" class="buketter">
+                <p>Bukket</p>
+                <p>Pris</p>
+            </div>
+            <div>
+                <img src="/imgs/bukket-4.webp" alt="Buketter" class="buketter">
+                <p>Bukket</p>
+                <p>Pris</p>
+            </div>
+            <div>
+                <img src="/imgs/bukket-5.webp" alt="Buketter" class="buketter">
+                <p>Bukket</p>
+                <p>Pris</p>
+            </div>
+            <div>
+                <img src="/imgs/bukket-6.webp" alt="Buketter" class="buketter">
+                <p>Bukket</p>
+                <p>Pris</p>
+            </div>
+            <div>
+                <img src="/imgs/bukket-7.webp" alt="Buketter" class="buketter">
+                <p>Bukket</p>
+                <p>Pris</p>
+            </div>
+            <div>
+                <img src="/imgs/bukket-8.webp" alt="Buketter" class="buketter">
+                <p>Bukket</p>
+                <p>Pris</p>
+            </div>
+            <div>
+                <img src="/imgs/bukket-9.webp" alt="Buketter" class="buketter">
+                <p>Bukket</p>
+                <p>Pris</p>
+            </div>
+
+        </section>
+
+        <section class="carousel_grid">
             <div class="carousel">
-                <h2 class="carousel_title">Find din Kategori</h2>
+                <h2 class="carousel_title" aria-label="Blomster til din begivenhed!">
+                    <svg viewBox="0 0 600 180">
+                        <defs>
+                            <path id="heading-curve" d="M 30 150 Q 300 -30 570 150" />
+                        </defs>
+                        <text>
+                            <textPath href="#heading-curve" startOffset="50%" text-anchor="middle">
+                                Blomster til din begivenhed!
+                            </textPath>
+                        </text>
+                        </text>
+                </h2>
+
                 <div class="carousel_track" id="carousel_track">
-                    <div class="carousel_slide" data-caption="Bukket">
-                        <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
+                    <div class="carousel_slide" data-caption="Jul">
+                        <a href="#"><img src="/imgs/jul.webp" alt="Jul" class="buketter"></a>
                     </div>
-                    <div class="carousel_slide" data-caption="Minimalistisk">
-                        <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
+                    <div class="carousel_slide" data-caption="Valentins dag">
+                        <a href="#"><img src="/imgs/valentin.webp" alt="Valentins dag" class="buketter"></a>
                     </div>
-                    <div class="carousel_slide" data-caption="Romantisk">
-                        <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
+                    <div class="carousel_slide" data-caption="Bryllup">
+                        <a href="#"><img src="/imgs/bryllup.webp" alt="Bryllup" class="buketter"></a>
                     </div>
-                    <div class="carousel_slide" data-caption="Farverig">
-                        <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
+                    <div class="carousel_slide" data-caption="Begravelse">
+                        <a href="#"><img src="/imgs/begravelse.webp" alt="Begravelse" class="buketter"></a>
                     </div>
-                    <div class="carousel_slide" data-caption="Klassisk">
-                        <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
+                    <div class="carousel_slide" data-caption="Mors dag">
+                        <a href="#"><img src="/imgs/mor.webp" alt="Mors dag" class="buketter"></a>
+                    </div>
+                    <div class="carousel_slide" data-caption="Fars dag">
+                        <a href="#"><img src="/imgs/far.webp" alt="Fars dag" class="buketter"></a>
+                    </div>
+                    <div class="carousel_slide" data-caption="Konfirmation">
+                        <a href="#"> <img src="/imgs/konf.webp" alt="Konfirmation" class="buketter"></a>
                     </div>
                 </div>
 
@@ -63,78 +148,27 @@
             </div>
         </section>
 
-
-        <section class="grid_2">
-            <div>
-                <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
-                <p>Bukket</p>
-                <p>Pris</p>
-            </div>
-            <div>
-                <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
-                <p>Bukket</p>
-                <p>Pris</p>
-            </div>
-            <div>
-                <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
-                <p>Bukket</p>
-                <p>Pris</p>
-            </div>
-            <div>
-                <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
-                <p>Bukket</p>
-                <p>Pris</p>
-            </div>
-            <div>
-                <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
-                <p>Bukket</p>
-                <p>Pris</p>
-            </div>
-            <div>
-                <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
-                <p>Bukket</p>
-                <p>Pris</p>
-            </div>
-            <div>
-                <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
-                <p>Bukket</p>
-                <p>Pris</p>
-            </div>
-            <div>
-                <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
-                <p>Bukket</p>
-                <p>Pris</p>
-            </div>
-            <div>
-                <img src="https://placehold.co/250x300" alt="Buketter" class="buketter">
-                <p>Bukket</p>
-                <p>Pris</p>
-            </div>
-
-        </section>
-
-
-        <section class="grid_3">
+        <section class="info_grid">
             <h2>Information</h2>
 
             <div>
-                <img src="#" alt="Icon" class="icon">
+                <img src="https://placehold.co/100x100" alt="Icon" class="icon">
                 <p>Kort info</p>
             </div>
             <div>
-                <img src="#" alt="Icon" class="icon">
+                <img src="https://placehold.co/100x100" alt="Icon" class="icon">
                 <p>Kort info</p>
             </div>
             <div>
-                <img src="#" alt="Icon" class="icon">
+                <img src="https://placehold.co/100x100" alt="Icon" class="icon">
                 <p>Kort info</p>
             </div>
             <div>
-                <img src="#" alt="Icon" class="icon">
+                <img src="https://placehold.co/100x100" alt="Icon" class="icon">
                 <p>Kort info</p>
             </div>
             <div>
-                <img src="#" alt="Icon" class="icon">
+                <img src="https://placehold.co/100x100" alt="Icon" class="icon">
                 <p>Kort info</p>
             </div>
         </section>
@@ -142,7 +176,43 @@
     </main>
 
     <footer>
+        <div>
+            <h2>Kontakt os</h2>
+            <ul>
+                <li><a href="#">Adresse: Wilders PI. 9A, 1403 København</a></li>
+                <li><a href="#">Telefon:(+45) 27 21 33 00</a></li>
+                <li><a href="#">Email: info@hagenuhre.com</a></li>
+            </ul>
+        </div>
 
+        <div>
+            <h2>Følg os</h2>
+            <ul>
+                <li><a href="https://www.facebook.com/hagenuhre">Facebook</a></li>
+                <li><a href="https://www.instagram.com/hagenuhre/">Instagram</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2>Ved bestilling</h2>
+            <ul>
+                <li>Betalings muligheder</li>
+            </ul>
+
+            <div class="payment_icons">
+                <img src="https://placehold.co/75x50" alt="kort" class="card">
+                <img src="https://placehold.co/75x50" alt="kort" class="card">
+                <img src="https://placehold.co/75x50" alt="kort" class="card">
+                <img src="https://placehold.co/75x50" alt="kort" class="card">
+                <img src="https://placehold.co/75x50" alt="kort" class="card">
+            </div>
+
+            <ul>
+                <li>Cookie- og privatlivspolitik</li>
+                <li>Handelsbetingelser</li>
+            </ul>
+
+            </ul>
+        </div>
     </footer>
 
     <script src="Javascript/buketter.js"></script>

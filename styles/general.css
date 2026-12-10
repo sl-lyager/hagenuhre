@@ -75,16 +75,31 @@ footer {
   display:grid;
   grid-template-columns: repeat(3,1fr);
   gap: 40px;
-  padding: 40px 5%;}
+  padding: 40px 5%;
+
+background-color: rgba(255, 179, 79, 0.669);}
 
   footer ul{
     list-style: none;
-    padding:0;
+    padding:5px;
+  }
+
+  footer h2{
+    color:rgb(67, 29, 0);
+    padding-bottom: 20px;
+    font-size: 25px;
   }
 
   footer a{
     text-decoration: none;
-    color: black;
+    color:rgb(79, 36, 3);
+   
+  }
+
+  footer li{
+color:rgb(79, 36, 3);
+padding-bottom: 10px;
+font-size: 18px;
   }
 
   .payment_icons{

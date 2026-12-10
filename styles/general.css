@@ -1,12 +1,23 @@
+*{
+    margin: 0;
+    padding:0;
+}
+
 /******************** HEADER **********************/
 header{
 display:grid;
 grid-template-columns: 1fr auto 1fr;
 align-items: center;
 
+position: sticky;
+top: 0;
+z-index: 1000;
+
 width: 100%;
 padding:20px 5%;
 box-sizing: border-box;
+
+background-color: rgba(255, 179, 79, 0.669);
 }
 
 .nav-left{
@@ -26,7 +37,7 @@ box-sizing: border-box;
 
 .logo img{
     width: 450px;
-    height: 100px;
+    height: 75px;
 }
 
 .nav-right{
@@ -40,10 +51,16 @@ box-sizing: border-box;
 }
 
 header a{
+    position: relative;
     text-decoration: none;
-    color:black;
+    color:rgb(79, 36, 3);
     font-size: 24px;
+    transition: color 0.3s ease;
 }
+header nav a:hover{
+    color: #ff8c00;
+}
+
 
 .cart_icon img{
     width: 50px;

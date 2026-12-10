@@ -1,4 +1,9 @@
 
+/************************* PAGE **********************/
+body{
+    background-color: #FFEED7;
+}
+
 /************************* CATEGORY ***********************/
 .category_section{
     display:flex;

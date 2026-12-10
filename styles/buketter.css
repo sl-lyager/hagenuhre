@@ -1,6 +1,53 @@
 
-/*****************************GRID 1******************************/
-.grid_1{
+/************************* CATEGORY ***********************/
+.category_section{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 5%;
+    gap: 30px;
+}
+
+.category_nav{
+    display: flex;
+    align-items: center;
+    gap:30px;
+}
+
+.category_nav a{
+    text-decoration: none;
+    color:black;
+    font-size: 18px;
+}
+
+.search_box{
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+    padding: 5px;
+}
+
+.search_box input{
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 8px;
+    width: 200px;
+}
+
+.search_box button{
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.search_box img{
+    width: 30px;
+}
+
+/***************************** CAROUSEL ******************************/
+.carousel_grid{
 display: flex;
 justify-content: center;
 padding:40px 20px;
@@ -20,15 +67,30 @@ padding:40px 20px;
 
 .carousel_title{
     position: absolute;
-    top:12%;
+    top:-2%;
     width:100%;
 
     text-align: center;
-    color:#faf0dc;
+    color:#ffffff;
     font-size: 32px;
 
     z-index:3;
 }
+
+.carousel_title svg{
+    width: 100%;
+    height: auto;
+    overflow:vi
+}
+
+.carousel_title text{
+    fill:#fafea1;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight: bold;
+    text-anchor: middle;
+}
+
 .carousel_track{
    position: absolute;
    top:50%;
@@ -107,21 +169,23 @@ padding:40px 20px;
 
 .carousel_caption{
     position: absolute;
-    top:72%;
+    top:78%;
 
     width:100%;
     text-align:center;
 
-    color:#faf0dc;
-    font-size: 30px;
+    color:#fafea1;
+    font-size: 35px;
     font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 
     z-index: 
     3;
 }
+  
 
-/******************************GRID 2**********************************/
-.grid_2{
+/******************************. PRODUCT GRID **********************************/
+.prodduct_grid{
     display:grid;
 grid-template-columns: repeat(3,1fr);
 gap: 25px 20px;
@@ -131,20 +195,20 @@ margin: 0 auto;
 padding: 40px 20px;
 }
 
-.grid_2 div{
+.prodduct_grid div{
     display: grid;
     grid-template-columns: 1fr auto;
     background-color: #F9941C;
 }
 
-.grid_2 img{
+.prodduct_grid img{
     grid-column: 1/-1;
     width: 100%;
     aspect-ratio: 3/4;
     object-fit: cover;
 }
 
-.grid_2 p {
+.prodduct_grid p {
     margin: 0;
     padding:8px 5px;
     font-size:12px;
@@ -152,7 +216,7 @@ padding: 40px 20px;
 
 
 /******************************GRID 3******************************/
-.grid_3{
+.info_grid{
     display:grid;
     grid-template-columns: repeat(5,1fr);
     gap:20px;
@@ -162,18 +226,18 @@ padding: 40px 20px;
     padding: 60px 20px;
 }
 
-.grid_3 h2{
+.info_grid h2{
     grid-column: 3;
     grid-row:1;
     text-align: center;
 }
 
-.grid_3 div{
+.info_grid div{
     grid-row:2;
     text-align: center;
 }
 
-.grid .icon{
+.info_grid .icon{
     width: 40px;
     height:40px;
     object-fit: contain;

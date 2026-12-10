@@ -1,0 +1,85 @@
+/******************** HEADER **********************/
+header{
+display:grid;
+grid-template-columns: 1fr auto 1fr;
+align-items: center;
+
+width: 100%;
+padding:20px 5%;
+box-sizing: border-box;
+}
+
+.nav-left{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+
+    padding-right: 20px;
+}
+
+.logo{
+    transform: rotateX(-50%);
+    display: flex;
+    align-items: center;
+}
+
+.logo img{
+    width: 450px;
+    height: 100px;
+}
+
+.nav-right{
+    grid-column: 3;
+    display:flex;
+    justify-content: flex-start;
+    align-items:center;
+    gap:30px;
+
+    padding-left: 20px;
+}
+
+header a{
+    text-decoration: none;
+    color:black;
+    font-size: 24px;
+}
+
+.cart_icon img{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    padding-left: 30px;
+}
+
+
+/*********************** FOOTER *********************/
+footer {
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 40px;
+  padding: 40px 5%;}
+
+  footer ul{
+    list-style: none;
+    padding:0;
+  }
+
+  footer a{
+    text-decoration: none;
+    color: black;
+  }
+
+  .payment_icons{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    margin: 15px 0;
+  }
+
+  .payment_icons img{
+    width: 75px;
+    height: 50px;
+    object-fit: contain;
+    align-items: center;
+  }

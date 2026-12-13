@@ -34,3 +34,12 @@ prevBtn.addEventListener("click",function(){
     showSlide();
 });
 showSlide();
+
+/****************** HEADER******************/
+
+const burger=document.querySelector("#burger");
+const header=document.querySelector("header");
+
+burger.addEventListener("click",function(){
+    header.classList.toggle("menu-open");
+});

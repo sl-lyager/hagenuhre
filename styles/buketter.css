@@ -1,7 +1,28 @@
 
 /************************* PAGE **********************/
+*{
+    margin: 0;
+    padding:0;
+}
+
+html{
+    --color-page:#FFF9EC;
+--color-yellow:#FFB540;
+--color-text:#5C1A24;
+--color-orange:#FB6502;
+--color-green:#6B7A57;
+--color-ligthgreen:#F0FFEC;
+}
+
 body{
-    background-color: #FFEED7;
+    background:var(--color-page);
+}
+
+h1{
+    font-size: 4rem;
+    color:var(--color-text);
+margin-left: 230px;
+margin-top:50px;
 }
 
 /************************* CATEGORY ***********************/
@@ -12,6 +33,7 @@ body{
 
     padding: 25px 5%;
     gap: 30px;
+    margin-left: 160px;
 }
 
 .category_nav{
@@ -22,15 +44,16 @@ body{
 
 .category_nav a{
     text-decoration: none;
-    color:black;
+    color:var(--color-text);
     font-size: 18px;
 }
 
 .search_box{
     display: flex;
     align-items: center;
-    border-bottom: 1px solid black;
+    border-bottom: 1px solid var(--color-text);
     padding: 5px;
+margin-right: 160px;
 }
 
 .search_box input{
@@ -64,7 +87,7 @@ padding:40px 20px;
     width: 750px;
     aspect-ratio: 1/1;
 
-    background-color: #F9941C;
+    background:var(--color-yellow);
     border-radius: 50%;
 
     overflow:hidden;
@@ -72,12 +95,12 @@ padding:40px 20px;
 
 .carousel_title{
     position: absolute;
-    top:-2%;
+    top:2%;
     width:100%;
 
     text-align: center;
-    color:#ffffff;
-    font-size: 32px;
+    color:var(--color-text);
+    font-size: 38px;
 
     z-index:3;
 }
@@ -89,7 +112,7 @@ padding:40px 20px;
 }
 
 .carousel_title text{
-    fill:#fafea1;
+    fill:var(--color-text);
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 30px;
     font-weight: bold;
@@ -158,7 +181,7 @@ padding:40px 20px;
     border: none;
     background: none;
     
-    color: #faf0dc;
+    color: var(--color-page);
     font-size: 65px;
     cursor:pointer;
     z-index: 3;
@@ -174,15 +197,16 @@ padding:40px 20px;
 
 .carousel_caption{
     position: absolute;
-    top:78%;
+    top:82%;
 
     width:100%;
     text-align:center;
 
-    color:#fafea1;
-    font-size: 35px;
+    color:var(--color-text);
+    font-size: 50px;
     font-weight: bold;
     font-family: Georgia, 'Times New Roman', Times, serif;
+
 
     z-index: 
     3;
@@ -197,7 +221,6 @@ gap: 25px 20px;
 
 max-width: 1000px;
 margin: 0 auto;
-padding: 40px 20px;
 }
 
 .prodduct_grid div{
@@ -208,7 +231,7 @@ padding: 40px 20px;
 
 .prodduct_grid img{
     grid-column: 1/-1;
-    width: 100%;
+    width: 116%;
     aspect-ratio: 3/4;
     object-fit: cover;
 }
@@ -220,7 +243,7 @@ padding: 40px 20px;
 }
 
 
-/******************************GRID 3******************************/
+/****************************** INFORMATION ******************************/
 .info_grid{
     display:grid;
     grid-template-columns: repeat(5,1fr);
@@ -232,6 +255,8 @@ padding: 40px 20px;
 }
 
 .info_grid h2{
+    font-size:2rem;
+    color:var(--color-orange);
     grid-column: 3;
     grid-row:1;
     text-align: center;
@@ -246,4 +271,49 @@ padding: 40px 20px;
     width: 40px;
     height:40px;
     object-fit: contain;
+}
+
+
+/******************** MOBILE ************************/
+@media (max-width:700px){
+.category_section{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.category_nav{
+    display: none;
+}
+
+ .burger{
+        display:block;
+        order:1;
+    }
+
+.search_box{
+        order:2;
+    
+    }
+
+h1{
+margin-left: 30px;
+}
+
+.category_section{
+    margin-left:10px ;
+}
+
+.search_box{
+    margin-left:140px;
+}
+
+
+.info_grid div{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+
 }

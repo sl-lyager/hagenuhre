@@ -1,0 +1,159 @@
+/********************** mobil first *************************/
+body {
+  background-color: #fcf6e9;
+}
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+.intro {
+  margin-bottom: 24px;
+}
+.intro h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  color: #5c1a24;
+}
+.intro p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #5c1a24;
+}
+.account_container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+.account_card {
+  background-color: #fcfaf3;
+  border: 1px solid #722c38;
+  border-radius: 4px;
+  padding: 24px;
+}
+.account_card h2 {
+  font-size: 26px;
+  margin-bottom: 24px;
+  color: #5c1a24;
+}
+.account_card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.form_field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.form_field label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #722c38;
+}
+.form_field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 12px;
+  border: 1px solid #722c38;
+  border-radius: 4px;
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  color: #722c38;
+  text-align: center;
+}
+.form_field input::placeholder {
+  color: #8c8070;
+}
+.form_field input:focus {
+  outline: 2px solid #707e59;
+  outline-offset: 2px;
+}
+.remember_me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.remember_me input {
+  width: 18px;
+  height: 18px;
+  accent-color: #707e59;
+  cursor: pointer;
+}
+.remember_me label {
+  font-size: 14px;
+  cursor: pointer;
+}
+.form_intro {
+  font-size: 16px;
+  font-weight: 600;
+  color: #722c38;
+}
+.form_info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.form_info p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+.primary_button {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  background-color: #6b7a57;
+  color: #ffffff;
+  border: 1px solid #6b7a57;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.4s ease;
+}
+.primary_button:hover {
+  background-color: #f0ffec;
+  color: #5c1a24;
+}
+
+.primary_button:focus-visible {
+  outline: 2px solid #5c1a24;
+  outline-offset: 3px;
+}
+.forgot_password {
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  color: #5c1a24;
+  text-decoration: underline;
+}
+
+.forgot_password:hover {
+  color: #6b7a57;
+}
+/********************************* desktop ****************************/
+@media (min-width: 768px) {
+  main {
+    padding: 64px 32px;
+  }
+
+  .intro {
+    margin-bottom: 32px;
+  }
+  .intro h1 {
+    font-size: 48px;
+  }
+  .account_container {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .account_card {
+    padding: 32px;
+  }
+  .account_card h2 {
+    font-size: 32px;
+  }
+}

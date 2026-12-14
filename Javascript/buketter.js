@@ -40,6 +40,6 @@ showSlide();
 const burger=document.querySelector("#burger");
 const header=document.querySelector("header");
 
-burger.addEventListener("click",function(){
+burger.addEventListener("click",()=>{
     header.classList.toggle("menu-open");
 });

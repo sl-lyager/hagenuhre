@@ -21,8 +21,8 @@ body{
 h1{
     font-size: 4rem;
     color:var(--color-text);
-margin-left: 230px;
 margin-top:50px;
+text-align: center;
 }
 
 /************************* CATEGORY ***********************/
@@ -87,7 +87,7 @@ padding:40px 20px;
     width: 750px;
     aspect-ratio: 1/1;
 
-    background:var(--color-yellow);
+    background-color:#ffb640ba;
     border-radius: 50%;
 
     overflow:hidden;
@@ -108,7 +108,7 @@ padding:40px 20px;
 .carousel_title svg{
     width: 100%;
     height: auto;
-    overflow:vi
+    overflow:visible;
 }
 
 .carousel_title text{
@@ -214,7 +214,7 @@ padding:40px 20px;
   
 
 /******************************. PRODUCT GRID **********************************/
-.prodduct_grid{
+.product_grid{
     display:grid;
 grid-template-columns: repeat(3,1fr);
 gap: 25px 20px;
@@ -223,25 +223,73 @@ max-width: 1000px;
 margin: 0 auto;
 }
 
-.prodduct_grid div{
+.product_card{
     display: grid;
     grid-template-columns: 1fr auto;
-    background-color: #F9941C;
+    background: transparent;
 }
 
-.prodduct_grid img{
+.product_image{
     grid-column: 1/-1;
-    width: 116%;
+    display: block;
+    overflow: hidden;
+}
+
+.product_grid img{
+    display: block;
+    width: 100%;
     aspect-ratio: 3/4;
     object-fit: cover;
+    transition: transform 0.4s ease;
+}
+.product_card:hover img{
+    transform: scale(1.05);
 }
 
-.prodduct_grid p {
-    margin: 0;
-    padding:8px 5px;
-    font-size:12px;
+.product_info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    grid-column: 1/-1;
+    gap: 10px;
+    padding: 10px 5px;
+    color: var(--color-text);
 }
 
+.product_info h3{
+    font-size: 15px;
+    font-weight: 500; 
+}
+
+.product_info p{
+    font-size: 15px;
+    white-space: nowrap;
+
+}
+
+.product_actions{
+    display: flex;
+    align-items: center;
+    gap:8px;
+}
+
+.product_actions a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.product_actions img{
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.product_actions a:hover img{
+    transform: scale(1.15);
+}
 
 /****************************** INFORMATION ******************************/
 .info_grid{
@@ -276,6 +324,8 @@ margin: 0 auto;
 
 /******************** MOBILE ************************/
 @media (max-width:700px){
+
+/**************** CATEGORY.  *****************/
 .category_section{
     display:flex;
     justify-content: space-between;
@@ -287,33 +337,127 @@ margin: 0 auto;
     display: none;
 }
 
- .burger{
+ .burger2{
         display:block;
         order:1;
     }
 
 .search_box{
-        order:2;
-    
+    order:2;
+    width: 70%;
+    margin:0;
     }
 
-h1{
-margin-left: 30px;
+.search_box input{
+    width: 100%;
+    min-width: 0;
+}
+
+.page_title{
+    font-size: 2rem;
+    margin: 30px 15px 20px;
+    text-align: center;
 }
 
 .category_section{
-    margin-left:10px ;
+    padding: 15px;
+    margin:0;
+    gap:15px;
 }
 
-.search_box{
-    margin-left:140px;
+
+/**************** CAROUSEL. *****************/
+.carousel_grid{
+    padding:30px 15px;
 }
 
+.carousel{
+    width: 90vw;
+aspect-ratio: 1/1;
+}
+
+.carousel_title{
+    top:5%;
+}
+
+.carousel-btn{
+    font-size:35px;
+}
+
+.carousel_caption{
+    font-size: 28px;
+    top:82%;
+}
+
+/************** PRODUCT GRID. **************/
+.product_grid{
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap:20px 12px;
+    padding:0 15px;
+}
+
+.product_card{
+    min-width: 0;
+}
+
+.product_card img{
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+}
+
+.product_info{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap:4px;
+    padding: 7px 5px;
+}
+
+.product_info h3{
+    font-size: 15px;
+}
+
+.product_info p{
+    font-size: 14px;
+}
+
+
+.product_grid article:last-child{
+    display:none;
+}
+
+/*************** INFORMATION. ***************/
+.info_grid{
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap:25px 15px;
+    padding:35px 20px;
+}
+
+.info_grid h2{
+    grid-column: 1/-1;
+    grid-row: auto;
+    text-align: center;
+}
 
 .info_grid div{
-    display:grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-row: auto;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
     gap: 10px;
 }
+
+.info_grid div:last-child{
+    grid-column: 1/-1;
+}
+
+.info_grid p{
+    font-size: 13px;
+    text-align: center;
+}
+
+
+
 
 }

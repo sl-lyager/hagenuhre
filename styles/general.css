@@ -42,14 +42,14 @@ background: var(--color-yellow);
 }
 
 .logo{
-    transform: rotateX(-50%);
     display: flex;
     align-items: center;
 }
 
 .logo img{
-    width: 450px;
-    height: 75px;
+    width: min(30vw,350px);
+    height: auto;
+    display:block;
 }
 
 .nav-right{
@@ -93,7 +93,10 @@ header nav a:hover{
         display:flex;
         justify-content: space-between;
         align-items: center;
-        position: relative;
+        position: sticky;
+        top:0;
+        padding:12px 20px;
+        min-height: 65px;
     }
 
     .nav-left,
@@ -104,6 +107,7 @@ header nav a:hover{
     .burger{
         display:block;
         order:1;
+        z-index:1002;
     }
 
     .logo{
@@ -114,31 +118,41 @@ header nav a:hover{
     }
 
     .logo img{
-    width: 300px;
-    height: 55px;
+    width: min(45vw,220px);
+    height: auto;
 }
 
-header.menu-open.nav-left,
-header.menu-open.nav-right{
+header.menu-open .nav-left,
+header.menu-open .nav-right{
     display: flex;
     flex-direction: column;
     position: absolute;
     top: 100%;
     left: 0%;
     width: 100%;
+    box-sizing: border-box;
     background:var(--color-page);
-    padding:20px;
+    padding:15px 20px;
     gap:20px;
-    z-index: 1000;
+    z-index: 1001;
 }
-header.menu-open.nav-left{
+header.menu-open .nav-left{
     top:100%;
 }
 
-header.menu-open.nav-right{
+header.menu-open .nav-right{
     top:100%;
 }
 
+header a{
+    font-size: 18px;
+}
+
+.cart_icon img{
+width: 35px;
+height: 35px;
+padding:0;
+}
 
 }
 
@@ -196,11 +210,24 @@ font-size: 18px;
     footer{
         display:grid;
     grid-template-columns: 1fr;
+    gap: 20px;
+    padding:30px 25px;
 }
 
 footer h2{
     border-top:1px solid var(--color-green);
     padding-top:20px;
+    padding-bottom: 12px;
+    font-size:21px;
+}
+
+footer li{
+    font-size: 15px;
+}
+
+.payment_icons{
+    grid-template-columns: repeat(3,75px);
+    gap:10px;
 }
 
 }

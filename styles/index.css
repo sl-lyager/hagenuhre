@@ -103,6 +103,11 @@ body{
     text-decoration: none;
 }
 
+.category_btn:hover{
+    background: var(--color-yellow);
+    color: var(--color-text);
+}
+
 .category_1,
 .category_2,
 .category_3{
@@ -158,4 +163,32 @@ body{
 .info_img h3{
     color: var(--color-text);
     margin-top: 10px;
+}
+
+.info_content p{
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+
+}
+
+ .info_btn{
+    padding:10px;
+    width: 100%;
+    text-align: center;
+    border: 1px solid var(--color-text);
+    color: var(--color-text);
+    text-decoration: none;
+ }
+
+ .info_btn:hover{
+    background: var(--color-yellow);
+    color: var(--color-text);
+ }
+
+/******************* MOBIL ************************/
+@media (min-width:700px){
+
+
+    /***************** INFO MOBIL****************/
+
 }

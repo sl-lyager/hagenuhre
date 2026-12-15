@@ -20,7 +20,6 @@ header{
 display:grid;
 grid-template-columns: 1fr auto 1fr;
 align-items: center;
-
 position: sticky;
 top: 0;
 z-index: 1000;
@@ -29,21 +28,29 @@ width: 100%;
 padding:20px 5%;
 box-sizing: border-box;
 
-background: var(--color-yellow);
+background: #ffb640c9;
+}
+
+.mobile_menu{
+    display: contents;
 }
 
 .nav-left{
+    grid-column: 1;
+    grid-row: 1;
     display: flex;
     justify-content: flex-end;
-    align-items: center;
     gap: 30px;
-
-    padding-right: 20px;
+    padding-right: 0 20px 0 0;
 }
 
 .logo{
+    grid-column: 2;
+    grid-row: 1;
     display: flex;
     align-items: center;
+    justify-content: center;
+    
 
 }
 
@@ -55,6 +62,7 @@ background: var(--color-yellow);
 
 .nav-right{
     grid-column: 3;
+    grid-row: 1;
     display:flex;
     justify-content: flex-start;
     align-items:center;
@@ -88,6 +96,8 @@ header nav a:hover{
     font-size:28px;
     cursor:pointer;
 }
+
+
 /******************** MOBIL HEADER ********************/
 @media(max-width:700px){
     header{
@@ -103,8 +113,18 @@ header nav a:hover{
 
     .burger{
         display:block;
+        background: none;
+        border: none;
+        font-size: 28px;
+        color: var(--color-text);
+        cursor: pointer;
+        transition: transform 0.3s ease;
         order:1;
         z-index:1002;
+    }
+
+    .burger:hover{
+        transform:scale(1.1);
     }
 
     .logo{
@@ -119,21 +139,25 @@ header nav a:hover{
     height: auto;
 }
 
-.mobil_menu{
+.mobile_menu{
 display: none;
 position:absolute;
 top:100%;
 left:0;
 width: 100%;
-background: var(--color-orange);
+
+background: var(--color-page);
 padding:25px 20px;
+
 box-sizing: border-box;
 flex-direction: column;
-gap:25px;
+gap:0px;
+
+box-shadow: 0 8px 15px rgba(0,0,0,0.08);
 z-index:1001;
 }
 
-header.menu-open .mobil-menu{
+header.menu-open .mobile_menu{
     display: flex;
 }
 
@@ -142,7 +166,7 @@ header.menu-open .mobil-menu{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap:20px;
+    gap:0;
     padding:0;
 }
 
@@ -156,6 +180,17 @@ header a {
     padding:0;
 }
 
+.mobile_menu nav a{
+    width: 100%;
+    text-align: center;
+    padding: 16px 0;
+    font-size: 19px;
+    border-bottom: 1px solid rgba(92,26,36,0.15);
+}
+
+.mobile_menu nav a:hover{
+    color:var(--color-orange);
+}
 
 }
 

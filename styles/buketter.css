@@ -337,10 +337,12 @@ margin: 0 auto;
     display: none;
 }
 
- .burger2{
-        display:block;
+.category_section button{
+    display:block;
         order:1;
-    }
+    z-index: 800;
+}
+
 
 .search_box{
     order:2;

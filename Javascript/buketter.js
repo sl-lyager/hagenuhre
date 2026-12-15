@@ -42,4 +42,13 @@ const header=document.querySelector("header");
 
 burger.addEventListener("click",()=>{
     header.classList.toggle("menu-open");
+
+const isOpen = header.classList.contains("menu-open");
+
+burger.innerHTML =isOpen ? "x" : "☰";
+
+burger.setAttribute(
+    "aria-label",
+    isOpen ? "Luk menu" : "Åben menu"
+);
 });

@@ -100,10 +100,6 @@ header nav a:hover{
         min-height: 65px;
     }
 
-    .nav-left,
-    .nav-right{
-        display:none;
-    }
 
     .burger{
         display:block;
@@ -123,37 +119,43 @@ header nav a:hover{
     height: auto;
 }
 
-header.menu-open .nav-left,
-header.menu-open .nav-right{
+.mobil_menu{
+display: none;
+position:absolute;
+top:100%;
+left:0;
+width: 100%;
+background: var(--color-orange);
+padding:25px 20px;
+box-sizing: border-box;
+flex-direction: column;
+gap:25px;
+z-index:1001;
+}
+
+header.menu-open .mobil-menu{
+    display: flex;
+}
+
+.nav-left,
+.nav-right{
     display: flex;
     flex-direction: column;
-    position: absolute;
-    top: 100%;
-    left: 0%;
-    width: 100%;
-    box-sizing: border-box;
-    background:var(--color-page);
-    padding:15px 20px;
+    align-items: flex-start;
     gap:20px;
-    z-index: 1001;
-}
-header.menu-open .nav-left{
-    top:100%;
+    padding:0;
 }
 
-header.menu-open .nav-right{
-    top:100%;
-}
-
-header a{
+header a {
     font-size: 18px;
 }
 
 .cart_icon img{
-width: 35px;
-height: 35px;
-padding:0;
+    width:35px;
+    height:35px;
+    padding:0;
 }
+
 
 }
 

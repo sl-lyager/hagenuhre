@@ -8,6 +8,12 @@
     <link rel="stylesheet" href="styles/general.css">
     <link rel="stylesheet" href="styles/buketter.css">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Modak&family=Nobile:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+
     <title>Buketter</title>
 </head>
 
@@ -42,7 +48,58 @@
 
     <main>
 
+
         <h1 class="page_title">HagenUhre Buketter</h1>
+
+
+        <section class="carousel_grid">
+            <div class="carousel">
+                <h2 class="carousel_title" aria-label="Blomster til din begivenhed!">
+                    <svg viewBox="0 0 600 180">
+                        <defs>
+                            <path id="heading-curve" d="M 30 150 Q 300 -30 570 150" />
+                        </defs>
+                        <text>
+                            <textPath href="#heading-curve" startOffset="50%" text-anchor="middle">
+                                Blomster til din begivenhed!
+                            </textPath>
+                        </text>
+                    </svg>
+                </h2>
+
+                <div class="carousel_track" id="carousel_track">
+                    <div class="carousel_slide" data-caption="Jul">
+                        <a href="#"><img src="/imgs/jul.webp" alt="Jul" class="buketter"></a>
+                    </div>
+                    <div class="carousel_slide" data-caption="Valentins dag">
+                        <a href="#"><img src="/imgs/valentin.webp" alt="Valentins dag" class="buketter"></a>
+                    </div>
+                    <div class="carousel_slide" data-caption="Bryllup">
+                        <a href="#"><img src="/imgs/bryllup.webp" alt="Bryllup" class="buketter"></a>
+                    </div>
+                    <div class="carousel_slide" data-caption="Begravelse">
+                        <a href="#"><img src="/imgs/begravelse.webp" alt="Begravelse" class="buketter"></a>
+                    </div>
+                    <div class="carousel_slide" data-caption="Mors dag">
+                        <a href="#"><img src="/imgs/mor.webp" alt="Mors dag" class="buketter"></a>
+                    </div>
+                    <div class="carousel_slide" data-caption="Fars dag">
+                        <a href="#"><img src="/imgs/far.webp" alt="Fars dag" class="buketter"></a>
+                    </div>
+                    <div class="carousel_slide" data-caption="Konfirmation">
+                        <a href="#"> <img src="/imgs/konf.webp" alt="Konfirmation" class="buketter"></a>
+                    </div>
+                </div>
+
+                <button type="button" class="carousel-btn prev" aria-label="Forrige billede">
+                    &#8592;
+                </button>
+                <button type="button" class="carousel-btn next" aria-label="Næste billede">
+                    &#8594;
+                </button>
+                <p class="carousel_caption"></p>
+            </div>
+        </section>
 
         <section class="category_section">
             <button class="burger" id="burger2" aria-label="Åben Menu">☰</button>
@@ -220,54 +277,7 @@
 
         </section>
 
-        <section class="carousel_grid">
-            <div class="carousel">
-                <h2 class="carousel_title" aria-label="Blomster til din begivenhed!">
-                    <svg viewBox="0 0 600 180">
-                        <defs>
-                            <path id="heading-curve" d="M 30 150 Q 300 -30 570 150" />
-                        </defs>
-                        <text>
-                            <textPath href="#heading-curve" startOffset="50%" text-anchor="middle">
-                                Blomster til din begivenhed!
-                            </textPath>
-                        </text>
-                    </svg>
-                </h2>
 
-                <div class="carousel_track" id="carousel_track">
-                    <div class="carousel_slide" data-caption="Jul">
-                        <a href="#"><img src="/imgs/jul.webp" alt="Jul" class="buketter"></a>
-                    </div>
-                    <div class="carousel_slide" data-caption="Valentins dag">
-                        <a href="#"><img src="/imgs/valentin.webp" alt="Valentins dag" class="buketter"></a>
-                    </div>
-                    <div class="carousel_slide" data-caption="Bryllup">
-                        <a href="#"><img src="/imgs/bryllup.webp" alt="Bryllup" class="buketter"></a>
-                    </div>
-                    <div class="carousel_slide" data-caption="Begravelse">
-                        <a href="#"><img src="/imgs/begravelse.webp" alt="Begravelse" class="buketter"></a>
-                    </div>
-                    <div class="carousel_slide" data-caption="Mors dag">
-                        <a href="#"><img src="/imgs/mor.webp" alt="Mors dag" class="buketter"></a>
-                    </div>
-                    <div class="carousel_slide" data-caption="Fars dag">
-                        <a href="#"><img src="/imgs/far.webp" alt="Fars dag" class="buketter"></a>
-                    </div>
-                    <div class="carousel_slide" data-caption="Konfirmation">
-                        <a href="#"> <img src="/imgs/konf.webp" alt="Konfirmation" class="buketter"></a>
-                    </div>
-                </div>
-
-                <button type="button" class="carousel-btn prev" aria-label="Forrige billede">
-                    &#8592;
-                </button>
-                <button type="button" class="carousel-btn next" aria-label="Næste billede">
-                    &#8594;
-                </button>
-                <p class="carousel_caption"></p>
-            </div>
-        </section>
 
         <section class="info_grid">
             <h2>Information</h2>

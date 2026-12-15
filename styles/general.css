@@ -76,6 +76,10 @@ header a{
     text-decoration: none;
     color:var(--color-text);
     font-size: 24px;
+  font-family: "GFS Didot", serif;
+  font-weight: 400;
+  font-style: normal;
+
     transition: color 0.3s ease;
 }
 header nav a:hover{
@@ -212,7 +216,7 @@ background:var(--color-yellow);}
   footer h2{
     color:var(--color-text);
     padding-bottom: 20px;
-    font-size: 25px;
+    font-size: 30px;
   }
 
   footer a{
@@ -224,7 +228,7 @@ background:var(--color-yellow);}
   footer li{
 color:var(--color-text);
 padding-bottom: 10px;
-font-size: 18px;
+font-size: 22px;
   }
 
   .payment_icons{

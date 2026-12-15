@@ -1,0 +1,186 @@
+.laek-page {
+  background-color: #ffeed7;
+}
+
+.laek-page .laek-category-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 25px 5%;
+  gap: 30px;
+}
+
+.laek-page .laek-category-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.laek-page .laek-category-nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+
+.laek-page .laek-category-nav a:hover {
+  text-decoration: underline;
+}
+
+.laek-page .laek-search-box {
+  display: flex;
+  align-items: center;
+
+  border-bottom: 1px solid black;
+  padding: 5px;
+}
+
+.laek-page .laek-search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+
+  padding: 8px;
+  width: 200px;
+}
+
+.laek-page .laek-search-box button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.laek-page .laek-search-box img {
+  width: 30px;
+}
+
+.laek-page .laek-product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 25px 20px;
+
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.laek-page .laek-product-grid > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+
+  background-color: #f9941c;
+  scroll-margin-top: 140px;
+}
+
+.laek-page .laek-product-grid img {
+  grid-column: 1 / -1;
+
+  width: 100%;
+  aspect-ratio: 3 / 4;
+
+  object-fit: cover;
+  display: block;
+}
+
+.laek-page .laek-product-grid p {
+  margin: 0;
+  padding: 8px 5px;
+
+  font-size: 12px;
+}
+
+.laek-page .laek-product-grid p:last-child {
+  white-space: nowrap;
+  text-align: right;
+}
+
+.laek-page .laek-info-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+
+  gap: 20px;
+
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.laek-page .laek-info-grid h2 {
+  grid-column: 3;
+  grid-row: 1;
+
+  text-align: center;
+}
+
+.laek-page .laek-info-grid div {
+  grid-row: 2;
+  text-align: center;
+}
+
+.laek-page .laek-icon {
+  width: 40px;
+  height: 40px;
+
+  object-fit: contain;
+}
+
+/************************* MOBIL *************************/
+
+@media (max-width: 768px) {
+  .laek-page .laek-category-section {
+    flex-direction: column;
+    align-items: center;
+
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .laek-page .laek-category-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 15px;
+  }
+
+  .laek-page .laek-category-nav a {
+    font-size: 14px;
+  }
+
+  .laek-page .laek-search-box {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .laek-page .laek-search-box input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .laek-page .laek-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px 15px;
+    padding: 20px 15px;
+  }
+
+  .laek-page .laek-product-grid p {
+    font-size: 11px;
+  }
+
+  .laek-page .laek-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+    padding: 40px 20px;
+  }
+
+  .laek-page .laek-info-grid h2 {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .laek-page .laek-info-grid div {
+    grid-row: auto;
+  }
+}

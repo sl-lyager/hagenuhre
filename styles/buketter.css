@@ -19,10 +19,15 @@ body{
 }
 
 h1{
-    font-size: 4rem;
+    font-size: 7rem;
     color:var(--color-text);
-margin-top:50px;
+margin-top:60px;
+margin-bottom: 50px;
 text-align: center;
+
+font-family: "Modak", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 /************************* CATEGORY ***********************/
@@ -33,7 +38,9 @@ text-align: center;
 
     padding: 25px 5%;
     gap: 30px;
-    margin-left: 160px;
+
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
 .category_nav{
@@ -46,14 +53,18 @@ text-align: center;
     text-decoration: none;
     color:var(--color-text);
     font-size: 18px;
+
+      font-family: "GFS Didot", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .search_box{
     display: flex;
     align-items: center;
-    border-bottom: 1px solid var(--color-text);
+    border-bottom: 1px solid var(--color-green);
     padding: 5px;
-margin-right: 160px;
+
 }
 
 .search_box input{
@@ -84,10 +95,11 @@ padding:40px 20px;
 .carousel{
     position: relative;
 
-    width: 750px;
+    width: 1000px;
+    height: 750px;
     aspect-ratio: 1/1;
 
-    background-color:#ffb640ba;
+    background-color:var(--color-green);
     border-radius: 50%;
 
     overflow:hidden;
@@ -95,12 +107,13 @@ padding:40px 20px;
 
 .carousel_title{
     position: absolute;
-    top:2%;
+    top:0%;
     width:100%;
 
     text-align: center;
-    color:var(--color-text);
+    color:var(--color-ligthgreen);
     font-size: 38px;
+
 
     z-index:3;
 }
@@ -112,11 +125,15 @@ padding:40px 20px;
 }
 
 .carousel_title text{
-    fill:var(--color-text);
+    fill:var(--color-ligthgreen);
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 30px;
     font-weight: bold;
     text-anchor: middle;
+
+     font-family: "GFS Didot", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .carousel_track{
@@ -202,10 +219,12 @@ padding:40px 20px;
     width:100%;
     text-align:center;
 
-    color:var(--color-text);
-    font-size: 50px;
-    font-weight: bold;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:var(--color-ligthgreen);
+    font-size: 55px;
+    
+    font-family: "GFS Didot", serif;
+  font-weight: 400;
+  font-style: normal;
 
 
     z-index: 
@@ -247,29 +266,40 @@ margin: 0 auto;
 }
 
 .product_info{
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto;
     justify-content: space-between;
     align-items: center;
-    grid-column: 1/-1;
-    gap: 10px;
+    gap: 8px;
     padding: 10px 5px;
     color: var(--color-text);
 }
 
 .product_info h3{
-    font-size: 15px;
-    font-weight: 500; 
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 20px;
+    
+      font-family: "GFS Didot", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .product_info p{
-    font-size: 15px;
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 18px;
     white-space: nowrap;
+    text-align: right;
 
 }
 
 .product_actions{
+    grid-column: 2;
+    grid-row: 2;
     display: flex;
-    align-items: center;
+    align-items: right;
     gap:8px;
 }
 
@@ -295,30 +325,45 @@ margin: 0 auto;
 .info_grid{
     display:grid;
     grid-template-columns: repeat(5,1fr);
-    gap:20px;
+    gap:30px;
 
-    max-width: 1200px;
+    max-width: 1500px;
     margin: 0 auto;
     padding: 60px 20px;
 }
 
 .info_grid h2{
-    font-size:2rem;
+    font-size:3rem;
     color:var(--color-orange);
     grid-column: 3;
     grid-row:1;
     text-align: center;
+    margin-bottom: 20px;
+
+     font-family: "GFS Didot", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .info_grid div{
+    width: 200px;
     grid-row:2;
     text-align: center;
+    
 }
 
 .info_grid .icon{
-    width: 40px;
-    height:40px;
+    width: 50px;
+    height:50px;
     object-fit: contain;
+}
+
+.info_grid p{
+    color: var(--color-text);
+    font-size: 18px;
+     font-family: "Nobile", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 
@@ -337,10 +382,12 @@ margin: 0 auto;
     display: none;
 }
 
- .burger2{
-        display:block;
+.category_section button{
+    display:block;
         order:1;
-    }
+    z-index: 800;
+}
+
 
 .search_box{
     order:2;
@@ -406,14 +453,6 @@ aspect-ratio: 1/1;
     object-fit: cover;
 }
 
-.product_info{
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap:4px;
-    padding: 7px 5px;
-}
-
 .product_info h3{
     font-size: 15px;
 }
@@ -422,6 +461,9 @@ aspect-ratio: 1/1;
     font-size: 14px;
 }
 
+.product_actions img{
+    width: 24px;
+}
 
 .product_grid article:last-child{
     display:none;
@@ -453,7 +495,7 @@ aspect-ratio: 1/1;
 }
 
 .info_grid p{
-    font-size: 13px;
+    font-size: 18px;
     text-align: center;
 }
 

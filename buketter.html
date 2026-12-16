@@ -8,6 +8,12 @@
     <link rel="stylesheet" href="styles/general.css">
     <link rel="stylesheet" href="styles/buketter.css">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Modak&family=Nobile:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+
     <title>Buketter</title>
 </head>
 
@@ -15,207 +21,36 @@
     <header>
 
         <button class="burger" id="burger" aria-label="Åben Menu">☰</button>
-        <nav class="nav-left">
-            <a href="Index.html">Forside</a>
-            <a href="buketter.html">Buketter</a>
-            <a href="laekkerier.html">Lækkerier</a>
-        </nav>
 
         <a href="Index.html" class="logo">
             <img src="/imgs/hagenuhre-logo1.svg" alt="Logo">
         </a>
 
-        <nav class="nav-right">
+        <div class="mobile_menu">
+            <nav class="nav-left">
+                <a href="Index.html">Forside</a>
+                <a href="buketter.html">Buketter</a>
+                <a href="laekkerier.html">Lækkerier</a>
+            </nav>
 
-            <a href="omos.html">Om os</a>
-            <a href="minkonto.html">Min konto</a>
-            <a href="#" class="cart_icon">
-                <img src="/imgs/basket_icon.svg" alt="Indkøbskurv">
-            </a>
-        </nav>
+            <nav class="nav-right">
+                <a href="omos.html">Om os</a>
+                <a href="minkonto.html">Min konto</a>
+                <a href="#" class="cart_icon">
+                    <img src="/imgs/basket_icon.svg" alt="Indkøbskurv">
+                </a>
+            </nav>
+        </div>
+
     </header>
 
 
 
     <main>
 
+
         <h1 class="page_title">HagenUhre Buketter</h1>
 
-        <section class="category_section">
-            <button class="burger" id="burger2" aria-label="Åben Menu">☰</button>
-            <nav class="category_nav"><a href="#">Alle buketter</a>
-                <a href="#">Efter farve</a>
-                <a href="#">Efter anledning</a>
-                <a href="#">Efter blomstertype</a>
-            </nav>
-
-            <div class="search_box">
-                <input type="search" placeholder="Søg efter buketter..." id="searchInput">
-                <button type="button">
-                    <img src="/imgs/search_icon.svg" alt="Søg">
-                </button>
-            </div>
-        </section>
-
-
-        <section class="product_grid">
-            <article class="product_card">
-                <a href="#" class="product_image"><img src="/imgs/bukket-1.webp" alt="Buketter" class="buketter"></a>
-                <div class="product_info">
-                    <h3>Burmeister</h3>
-                    <p>-700,00 kr.</p>
-
-                    <div class="product_actions">
-                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
-                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
-                        </a>
-
-                        <a href="#" class="favorite" aria-label="favoritter">
-                            <img src="/imgs/fav_icon.svg" alt="favoritter">
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product_card">
-                <a href="#" class="product_image"><img src="/imgs/bukket-2.webp" alt="Buketter" class="buketter"></a>
-                <div class="product_info">
-                    <h3>Ørnskov</h3>
-                    <p>-700,00 kr.</p>
-                    <div class="product_actions">
-                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
-                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
-                        </a>
-
-                        <a href="#" class="favorite" aria-label="favoritter">
-                            <img src="/imgs/fav_icon.svg" alt="favoritter">
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product_card">
-                <a href="#" class="product_image"><img src="/imgs/bukket-3.webp" alt="Buketter" class="buketter"></a>
-                <div class="product_info">
-                    <h3>Mikkel Vibe</h3>
-                    <p>-700,00 kr.</p>
-                    <div class="product_actions">
-                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
-                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
-                        </a>
-
-                        <a href="#" class="favorite" aria-label="favoritter">
-                            <img src="/imgs/fav_icon.svg" alt="favoritter">
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product_card"><a href="#" class="product_image">
-                    <img src="/imgs/bukket-4.webp" alt="Buketter" class="buketter"></a>
-                <div class="product_info">
-                    <h3>Bodenhoff</h3>
-                    <p>-275,00 kr.</p>
-                    <div class="product_actions">
-                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
-                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
-                        </a>
-
-                        <a href="#" class="favorite" aria-label="favoritter">
-                            <img src="/imgs/fav_icon.svg" alt="favoritter">
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product_card"><a href="#" class="product_image">
-                    <img src="/imgs/bukket-5.webp" alt="Buketter" class="buketter"></a>
-                <div class="product_info">
-                    <h3>Oven Vandet</h3>
-                    <p>-275,00 kr.</p>
-                    <div class="product_actions">
-                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
-                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
-                        </a>
-
-                        <a href="#" class="favorite" aria-label="favoritter">
-                            <img src="/imgs/fav_icon.svg" alt="favoritter">
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-
-            <article class="product_card"><a href="#" class="product_image"><img src="/imgs/bukket-6.webp"
-                        alt="Buketter" class="buketter"></a>
-                <div class="product_info">
-                    <h3>Nicolai Eigtved</h3>
-                    <p>-500,00 kr.</p>
-                    <div class="product_actions">
-                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
-                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
-                        </a>
-
-                        <a href="#" class="favorite" aria-label="favoritter">
-                            <img src="/imgs/fav_icon.svg" alt="favoritter">
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product_card"><a href="#" class="product_image"><img src="/imgs/bukket-7.webp"
-                        alt="Buketter" class="buketter"></a>
-                <div class="product_info">
-                    <h3>Christianshavnerbuketten</h3>
-                    <p>-465,00 kr.</p>
-                    <div class="product_actions">
-                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
-                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
-                        </a>
-
-                        <a href="#" class="favorite" aria-label="favoritter">
-                            <img src="/imgs/fav_icon.svg" alt="favoritter">
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product_card"><a href="#" class="product_image"><img src="/imgs/bukket-8.webp"
-                        alt="Buketter" class="buketter"></a>
-                <div class="product_info">
-                    <h3>Andreas bjørn</h3>
-                    <p>-275,00 kr.</p>
-                    <div class="product_actions">
-                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
-                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
-                        </a>
-
-                        <a href="#" class="favorite" aria-label="favoritter">
-                            <img src="/imgs/fav_icon.svg" alt="favoritter">
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="product_card"><a href="#" class="product_image"><img src="/imgs/bukket-9.webp"
-                        alt="Buketter" class="buketter"></a>
-                <div class="product_info">
-                    <h3>David Balfour</h3>
-                    <p>-275,00 kr.</p>
-                    <div class="product_actions">
-                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
-                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
-                        </a>
-
-                        <a href="#" class="favorite" aria-label="favoritter">
-                            <img src="/imgs/fav_icon.svg" alt="favoritter">
-                        </a>
-                    </div>
-                </div>
-            </article>
-
-
-        </section>
 
         <section class="carousel_grid">
             <div class="carousel">
@@ -265,6 +100,184 @@
                 <p class="carousel_caption"></p>
             </div>
         </section>
+
+        <section class="category_section">
+            <button class="burger" id="burger2" aria-label="Åben Menu">☰</button>
+            <nav class="category_nav"><a href="#">Alle buketter</a>
+                <a href="#">Efter farve</a>
+                <a href="#">Efter anledning</a>
+                <a href="#">Efter blomstertype</a>
+            </nav>
+
+            <div class="search_box">
+                <input type="search" placeholder="Søg efter buketter..." id="searchInput">
+                <button type="button">
+                    <img src="/imgs/search_icon.svg" alt="Søg">
+                </button>
+            </div>
+        </section>
+
+
+        <section class="product_grid">
+            <article class="product_card">
+                <a href="#" class="product_image"><img src="/imgs/bukket-1.webp" alt="Buketter" class="buketter"></a>
+                <div class="product_info">
+                    <h3>Burmeister</h3>
+                    <p>700,00 kr.</p>
+
+                    <div class="product_actions">
+                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
+                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+
+                        <a href="#" class="favorite" aria-label="favoritter">
+                            <img src="/imgs/fav_icon.svg" alt="favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product_card">
+                <a href="#" class="product_image"><img src="/imgs/bukket-2.webp" alt="Buketter" class="buketter"></a>
+                <div class="product_info">
+                    <h3>Ørnskov</h3>
+                    <p>700,00 kr.</p>
+                    <div class="product_actions">
+                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
+                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+
+                        <a href="#" class="favorite" aria-label="favoritter">
+                            <img src="/imgs/fav_icon.svg" alt="favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product_card">
+                <a href="#" class="product_image"><img src="/imgs/bukket-3.webp" alt="Buketter" class="buketter"></a>
+                <div class="product_info">
+                    <h3>Mikkel Vibe</h3>
+                    <p>700,00 kr.</p>
+                    <div class="product_actions">
+                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
+                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+
+                        <a href="#" class="favorite" aria-label="favoritter">
+                            <img src="/imgs/fav_icon.svg" alt="favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product_card"><a href="#" class="product_image">
+                    <img src="/imgs/bukket-4.webp" alt="Buketter" class="buketter"></a>
+                <div class="product_info">
+                    <h3>Bodenhoff</h3>
+                    <p>275,00 kr.</p>
+                    <div class="product_actions">
+                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
+                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+
+                        <a href="#" class="favorite" aria-label="favoritter">
+                            <img src="/imgs/fav_icon.svg" alt="favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product_card"><a href="#" class="product_image">
+                    <img src="/imgs/bukket-5.webp" alt="Buketter" class="buketter"></a>
+                <div class="product_info">
+                    <h3>Oven Vandet</h3>
+                    <p>275,00 kr.</p>
+                    <div class="product_actions">
+                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
+                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+
+                        <a href="#" class="favorite" aria-label="favoritter">
+                            <img src="/imgs/fav_icon.svg" alt="favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="product_card"><a href="#" class="product_image"><img src="/imgs/bukket-6.webp"
+                        alt="Buketter" class="buketter"></a>
+                <div class="product_info">
+                    <h3>Nicolai Eigtved</h3>
+                    <p>500,00 kr.</p>
+                    <div class="product_actions">
+                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
+                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+
+                        <a href="#" class="favorite" aria-label="favoritter">
+                            <img src="/imgs/fav_icon.svg" alt="favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product_card"><a href="#" class="product_image"><img src="/imgs/bukket-7.webp"
+                        alt="Buketter" class="buketter"></a>
+                <div class="product_info">
+                    <h3>Christianshavnerbuketten</h3>
+                    <p>465,00 kr</p>
+                    <div class="product_actions">
+                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
+                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+
+                        <a href="#" class="favorite" aria-label="favoritter">
+                            <img src="/imgs/fav_icon.svg" alt="favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product_card"><a href="#" class="product_image"><img src="/imgs/bukket-8.webp"
+                        alt="Buketter" class="buketter"></a>
+                <div class="product_info">
+                    <h3>Andreas bjørn</h3>
+                    <p>275,00 kr</p>
+                    <div class="product_actions">
+                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
+                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+
+                        <a href="#" class="favorite" aria-label="favoritter">
+                            <img src="/imgs/fav_icon.svg" alt="favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product_card"><a href="#" class="product_image"><img src="/imgs/bukket-9.webp"
+                        alt="Buketter" class="buketter"></a>
+                <div class="product_info">
+                    <h3>David Balfour</h3>
+                    <p>275,00 kr</p>
+                    <div class="product_actions">
+                        <a href="#" class="add_to_cart" aria-label="Læg i kurv">
+                            <img src="/imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+
+                        <a href="#" class="favorite" aria-label="favoritter">
+                            <img src="/imgs/fav_icon.svg" alt="favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+        </section>
+
+
 
         <section class="info_grid">
             <h2>Information</h2>

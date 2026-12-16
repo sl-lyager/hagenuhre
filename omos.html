@@ -5,34 +5,212 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles/general.css">
-    <link rel="stylesheet" href="styles/buketter.css">
-
-    <title>min konto </title>
+    <link rel="stylesheet" href="styles/omos.css">
+    <script src="Javascript/omos.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Modak&family=Nobile:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <title>om os HAGEN UHRE </title>
 </head>
 
 <body>
     <header>
-        <nav class="nav-left">
-            <a href="Index.html">Forside</a>
-            <a href="buketter.html">Buketter</a>
-            <a href="laekkerier.html">Lækkerier</a>
-        </nav>
+        <button class="burger" id="burger" aria-label="Åben Menu">☰</button>
 
         <a href="Index.html" class="logo">
-            <img src="https://placehold.co/450x75" alt="Logo">
+            <img src="/imgs/hagenuhre-logo1.svg" alt="Logo">
         </a>
 
-        <nav class="nav-right">
+        <div class="mobile_menu">
+            <nav class="nav-left">
+                <a href="Index.html">Forside</a>
+                <a href="buketter.html">Buketter</a>
+                <a href="laekkerier.html">Lækkerier</a>
+            </nav>
 
-            <a href="omos.html">Om os</a>
-            <a href="minkonto.html">Min konto</a>
-            <a href="#" class="cart_icon">
-                <img src="https://placehold.co/50x50" alt="Indkøbskurv">
-            </a>
-        </nav>
+            <nav class="nav-right">
+                <a href="omos.html">Om os</a>
+                <a href="minkonto.html">Min konto</a>
+                <a href="#" class="cart_icon">
+                    <img src="/imgs/basket_icon.svg" alt="Indkøbskurv">
+                </a>
+            </nav>
+        </div>
     </header>
 
-    <main>
+
+    <main class="om-os">
+
+        <!-- HERO -->
+        <section class="hero">
+            <video class="hero_video" autoplay muted loop playsinline aria-hidden="true">
+                <source src="imgs/hero-video.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero_overlay"></div>
+
+            <div class="hero_content">
+                <p class="eyebrow">Om HagenUhre</p>
+
+                <h1>Mere end blomster</h1>
+
+                <p class="hero_subtitle">
+                    Passion, natur og håndværk
+                </p>
+            </div>
+
+            <a href="#historie" class="scroll_arrow" aria-label="Scroll til vores historie">
+                <svg width="32" height="16" viewBox="0 0 32 16">
+                    <path d="M2 2 L16 14 L30 2" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </a>
+            <div class="video_controls">
+
+                <button type="button" id="mute_btn" aria-label="Slå lyden til">
+                    🔇
+                </button>
+
+                <button type="button" id="pause_btn" aria-label="Sæt video på pause">
+                    ❚❚
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- VORES HISTORIE -->
+        <section class="historie" id="historie">
+
+            <div class="historie_inner">
+
+                <div class="historie_content">
+
+                    <p class="eyebrow">Historien bag</p>
+
+                    <h2>En passion for blomster</h2>
+
+                    <p class="broedtekst">
+                        Bag HagenUhre står Charlotte HagenUhre
+                        og en passion for blomster, natur og
+                        kreativitet. Med et personligt udtryk
+                        og en kærlighed til det florale håndværk
+                        skabes blomsteroplevelser, hvor æstetik
+                        og personlighed går hånd i hånd.
+                    </p>
+
+                </div>
+                <div class="billedcollage">
+
+                    <img class="portraet" src="imgs/charlotte.png" alt="Charlotte HagenUhre">
+
+                    <div class="collage_right">
+
+                        <img class="blomster" src="imgs/buket.png" alt="Blomsterbuket fra HagenUhre">
+
+                        <img class="haandvaerk" src="imgs/handverk.png" alt="Det florale håndværk">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- KERNEVÆRDIER -->
+        <section class="kernevaerdier">
+
+            <div class="vaerdier_inner">
+
+                <div class="vaerdier_heading">
+
+                    <p class="eyebrow">Det vi tror på</p>
+
+                    <h2>Vores kerneværdier</h2>
+
+                </div>
+
+                <div class="accordion">
+
+                    <details>
+                        <summary>Bæredygtighed</summary>
+
+                        <p>
+                            Med omtanke for naturen og respekt
+                            for sæsonens blomster ønsker vi at
+                            skabe blomsteroplevelser med fokus
+                            på ansvarlighed.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Kvalitet</summary>
+
+                        <p>
+                            Vi har fokus på detaljen, materialerne
+                            og det florale håndværk. Hver kreation
+                            skabes med omhu og sans for æstetik.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>Kreativitet</summary>
+
+                        <p>
+                            Naturen er vores inspirationskilde.
+                            Vi arbejder med farver, former og
+                            teksturer for at skabe et personligt
+                            og kunstnerisk udtryk.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SAMARBEJDSPARTNERE -->
+        <section class="samarbejdspartnere">
+
+            <div class="partners_inner">
+
+                <div class="partners_heading">
+
+                    <p class="eyebrow">Sammen skaber vi</p>
+
+                    <h2>Udvalgte samarbejdspartnere</h2>
+
+                </div>
+                <div class="logo_grid">
+
+                    <img class="partner_logo" src="imgs/virksomhed01.png" alt="">
+
+                    <img class="partner_logo" src="imgs/virksomhed02.png" alt="">
+
+                    <img class="partner_logo" src="imgs/virksomhed03.png" alt="">
+
+                    <img class="partner_logo" src="imgs/virksomhed04.png" alt="">
+
+                    <img class="partner_logo" src="imgs/virksomhed05.png" alt="">
+
+                    <img class="partner_logo" src="imgs/virksomhed06.png" alt="">
+
+                    <img class="partner_logo" src="imgs/virksomhed07.png" alt="">
+
+                    <img class="partner_logo" src="imgs/virksomhed08.png" alt="">
+
+                </div>
+
+            </div>
+
+        </section>
+
 
 
     </main>
@@ -62,11 +240,11 @@
             </ul>
 
             <div class="payment_icons">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
+                <img src="/imgs/visa.webp" alt="kort" class="card">
+                <img src="/imgs/master.webp" alt="kort" class="card">
+                <img src="/imgs/visa-e.webp" alt="kort" class="card">
+                <img src="/imgs/maestro.webp" alt="kort" class="card">
+                <img src="/imgs/dk.webp" alt="kort" class="card">
             </div>
 
             <ul>
@@ -74,7 +252,7 @@
                 <li><a href="#">Handelsbetingelser</a></li>
             </ul>
 
-            </ul>
+
         </div>
     </footer>
 </body>

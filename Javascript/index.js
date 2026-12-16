@@ -25,6 +25,8 @@ burger.addEventListener("click",()=>{
 
 const isOpen = header.classList.contains("menu-open");
 
+burger.innerHTML =isOpen ? "x" : "☰";
+
 burger.setAttribute(
     "aria-label",
     isOpen ? "Luk menu" : "Åben menu"

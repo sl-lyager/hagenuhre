@@ -3,7 +3,7 @@
 *{
     margin: 0;
     padding:0;
-    box-sizing: border-box;
+  
 }
 
 html{
@@ -13,6 +13,7 @@ html{
 --color-orange:#FB6502;
 --color-green:#6B7A57;
 --color-ligthgreen:#F0FFEC;
+--light-cream: #fcfaf3;
 }
 
 body{
@@ -26,7 +27,7 @@ margin-top:60px;
 margin-bottom: 50px;
 text-align: center;
 
-font-family: "Modak", system-ui;
+font-family: "GFS Didot", serif;
   font-weight: 400;
   font-style: normal;
 }
@@ -90,32 +91,31 @@ font-family: "Modak", system-ui;
 .carousel_grid{
 display: flex;
 justify-content: center;
-padding:40px 20px;
+width: 100%;
+padding:0;
 }
 
 .carousel{
     position: relative;
 
     width: 100%;
-    max-width: 900px;
-    height: auto;
-    aspect-ratio: 1/1;
+    max-width: none;
+    height: 950px;
 
-    background-color:var(--color-green);
-    border-radius: 50%;
+    background-color:var(--light-cream);
 
+    border-radius: 0;
     overflow:hidden;
 }
 
 .carousel_title{
     position: absolute;
-    top:0%;
+    top:-10%;
     width:100%;
 
     text-align: center;
-    color:var(--color-ligthgreen);
+    color:var(--color-text);
     font-size: 38px;
-
 
     z-index:3;
 }
@@ -127,7 +127,7 @@ padding:40px 20px;
 }
 
 .carousel_title text{
-    fill:var(--color-ligthgreen);
+    fill:var(--color-text);
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 30px;
     font-weight: bold;
@@ -140,11 +140,11 @@ padding:40px 20px;
 
 .carousel_track{
    position: absolute;
-   top:50%;
+   top:55%;
    left:50%;
 
    width:100%;
-   height: 45%;
+   height: 55%;
 
    transform: translate(-50%,-50%);
 }
@@ -154,7 +154,7 @@ padding:40px 20px;
     top:50%;
     left:50%;
 
-    width:35%;
+    width:28%;
     height:100%;
 
     transform: translate(-50%, -50%);
@@ -172,56 +172,56 @@ padding:40px 20px;
 }
 
 .carousel_slide.active{
-    width: 45%;
-    height: 125%;
+    width: 35%;
+    height: 115%;
 
     opacity: 1;
     z-index: 2;
 }
 
 .carousel_slide.prev{
-    left: 27%;
+    left: 25%;
     opacity: 1;
     z-index: 1;
 }
 
 .carousel_slide.next{
-    left:73%;
+    left:75%;
     opacity: 1;
     z-index: 1;
 }
 
 .carousel-btn{
     position: absolute;
-    top:50%;
+    top:55%;
 
     transform: translateY(-50%);
 
     border: none;
     background: none;
     
-    color: var(--color-page);
+    color: var(--color-text);
     font-size: 65px;
     cursor:pointer;
     z-index: 3;
 }
 
 .carousel-btn.prev{
-    left:2%;
+    left:5%;
 }
 
 .carousel-btn.next{
-    right:2%;
+    right:5%;
 }
 
 .carousel_caption{
     position: absolute;
-    top:82%;
+    top:89%;
 
     width:100%;
     text-align:center;
 
-    color:var(--color-ligthgreen);
+    color:var(--color-text);
     font-size: 55px;
     
     font-family: "GFS Didot", serif;
@@ -422,12 +422,29 @@ margin: 0 auto;
 }
 
 .carousel{
-    width: 90vw;
-aspect-ratio: 1/1;
+   height:430px
+}
+
+.carousel_track{
+    height: 45%;
+}
+
+.carousel_slide.active{
+    width: 48%;
+    height: 115%;
+}
+
+.carousel_slide.prev{
+    left:20%;
+}
+
+.carousel_slide.next{
+    left:80%;
 }
 
 .carousel_title{
-    top:5%;
+    top:0;
+    font-size: 22px;
 }
 
 .carousel-btn{
@@ -436,7 +453,6 @@ aspect-ratio: 1/1;
 
 .carousel_caption{
     font-size: 28px;
-    top:82%;
 }
 
 /************** PRODUCT GRID. **************/

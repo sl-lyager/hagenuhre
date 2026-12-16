@@ -7,30 +7,37 @@
     <link rel="stylesheet" href="styles/general.css">
     <link rel="stylesheet" href="styles/minkonto.css">
     <script src="Javascript/minkonto.js" defer></script>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Modak&family=Nobile:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
     <title>min konto </title>
 </head>
 
 <body>
     <header>
-        <nav class="nav-left">
-            <a href="Index.html">Forside</a>
-            <a href="buketter.html">Buketter</a>
-            <a href="maerkedage.html">Mærkedage</a>
-        </nav>
+        <button class="burger" id="burger" aria-label="Åben Menu">☰</button>
 
         <a href="Index.html" class="logo">
-            <img src="https://placehold.co/450x75" alt="Logo">
+            <img src="/imgs/hagenuhre-logo1.svg" alt="Logo">
         </a>
 
-        <nav class="nav-right">
+        <div class="mobile_menu">
+            <nav class="nav-left">
+                <a href="Index.html">Forside</a>
+                <a href="buketter.html">Buketter</a>
+                <a href="laekkerier.html">Lækkerier</a>
+            </nav>
 
-            <a href="omos.html">Om os</a>
-            <a href="minkonto.html">Min konto</a>
-            <a href="#" class="cart_icon">
-                <img src="https://placehold.co/50x50" alt="Indkøbskurv">
-            </a>
-        </nav>
+            <nav class="nav-right">
+                <a href="omos.html">Om os</a>
+                <a href="minkonto.html">Min konto</a>
+                <a href="#" class="cart_icon">
+                    <img src="/imgs/basket_icon.svg" alt="Indkøbskurv">
+                </a>
+            </nav>
+        </div>
     </header>
 
     <main>
@@ -106,11 +113,11 @@
             </ul>
 
             <div class="payment_icons">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
+                <img src="/imgs/visa.webp" alt="kort" class="card">
+                <img src="/imgs/master.webp" alt="kort" class="card">
+                <img src="/imgs/visa-e.webp" alt="kort" class="card">
+                <img src="/imgs/maestro.webp" alt="kort" class="card">
+                <img src="/imgs/dk.webp" alt="kort" class="card">
             </div>
 
             <ul>
@@ -118,7 +125,7 @@
                 <li><a href="#">Handelsbetingelser</a></li>
             </ul>
 
-            </ul>
+
         </div>
     </footer>
 </body>

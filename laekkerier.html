@@ -4,8 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/svg+xml" href="imgs/hagenuhre-logo2.svg">
+
     <link rel="stylesheet" href="styles/general.css">
     <link rel="stylesheet" href="styles/laekkerier.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Modak&family=Nobile:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
 
     <title>Lækkerier</title>
 </head>
@@ -13,264 +22,640 @@
 <body class="laek-page">
 
     <header>
+
+        <button class="burger" id="burger" aria-label="Åben Menu">☰</button>
+
         <nav class="nav-left">
             <a href="Index.html">Forside</a>
             <a href="buketter.html">Buketter</a>
-            <a href="maerkedage.html">Mærkedage</a>
+            <a href="laekkerier.html">Lækkerier</a>
         </nav>
 
         <a href="Index.html" class="logo">
-            <img src="https://placehold.co/450x75" alt="Logo">
+            <img src="imgs/hagenuhre-logo1.svg" alt="Logo">
         </a>
 
         <nav class="nav-right">
-
             <a href="omos.html">Om os</a>
             <a href="minkonto.html">Min konto</a>
+
             <a href="#" class="cart_icon">
-                <img src="https://placehold.co/50x50" alt="Indkøbskurv">
+                <img src="imgs/basket_icon.svg" alt="Indkøbskurv">
             </a>
         </nav>
-    </header>
 
+    </header>
 
     <main>
 
+        <h1 class="laek-title">Lækkerier</h1>
 
 
-        <section class="laek-category-section">
-
-            <nav class="laek-category-nav">
-                <a href="#alle">Alle lækkerier</a>
-                <a href="#chokolade">Chokolade</a>
-                <a href="#lakrids">Lakrids</a>
-                <a href="#vin">Vin &amp; champagne</a>
-                <a href="#gaver">Gaver &amp; velvære</a>
-            </nav>
-
-            <div class="laek-search-box">
-                <input type="search" placeholder="Søg efter lækkerier...">
-                <button type="button">
-                    <img src="https://placehold.co/20x20" alt="Søg">
-                </button>
-            </div>
-
-        </section>
-
-
-        <!-- PRODUKTER -->
 
         <section class="laek-product-grid" id="alle">
 
-            <div id="chokolade">
-                <img src="imgs/laekkerier-1.webp" alt="Summerbird Amberholic Giftbag">
-                <p>Summerbird – Amberholic Giftbag</p>
-                <p>299 kr.</p>
-            </div>
 
-            <div>
-                <img src="imgs/laekkerier-2.webp" alt="Summerbird Collection 9">
-                <p>Summerbird – Collection 9</p>
-                <p>139 kr.</p>
-            </div>
 
-            <div>
-                <img src="imgs/laekkerier-3.webp" alt="Summerbird Collection 18">
-                <p>Summerbird – Collection 18</p>
-                <p>269 kr.</p>
-            </div>
+            <article class="laek-product-card" id="chokolade">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-1.webp" alt="Summerbird Amberholic Giftbag">
+                </a>
 
-            <div>
-                <img src="imgs/laekkerier-4.webp" alt="Summerbird Collection 27">
-                <p>Summerbird – Collection 27</p>
-                <p>389 kr.</p>
-            </div>
+                <div class="laek-product-info">
+                    <h3>Summerbird – Amberholic Giftbag</h3>
+                    <p>299,00 kr.</p>
 
-            <div>
-                <img src="imgs/laekkerier-5.webp" alt="Summerbird Sommerfugle Amber">
-                <p>Summerbird – Sommerfugle Amber 10</p>
-                <p>169 kr.</p>
-            </div>
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
 
-            <div>
-                <img src="imgs/laekkerier-6.webp" alt="Chokoladekugler">
-                <p>10 X Chokolade Kugler</p>
-                <p>69 kr.</p>
-            </div>
 
-            <div id="vin">
-                <img src="imgs/laekkerier-7.webp" alt="Champagne">
-                <p>Champagne</p>
-                <p>400 kr.</p>
-            </div>
 
-            <div>
-                <img src="imgs/laekkerier-8.webp" alt="Markus Rød">
-                <p>Markus Rød</p>
-                <p>220 kr.</p>
-            </div>
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-2.webp" alt="Summerbird Collection 9">
+                </a>
 
-            <div id="gaver">
-                <img src="imgs/laekkerier-9.webp" alt="Duftlys Lemon og Lime">
-                <p>Duftlys Lemon &amp; Lime</p>
-                <p>139 kr.</p>
-            </div>
+                <div class="laek-product-info">
+                    <h3>Summerbird – Collection 9</h3>
+                    <p>139,00 kr.</p>
 
-            <div>
-                <img src="imgs/laekkerier-10.webp" alt="Markus Hvid">
-                <p>Markus Hvid</p>
-                <p>175 kr.</p>
-            </div>
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
 
-            <div>
-                <img src="imgs/laekkerier-11.webp" alt="Rosé">
-                <p>Rosé</p>
-                <p>175 kr.</p>
-            </div>
 
-            <div>
-                <img src="imgs/laekkerier-12.webp" alt="Pinot Rød">
-                <p>Pinot Rød</p>
-                <p>250 kr.</p>
-            </div>
 
-            <div>
-                <img src="imgs/laekkerier-13.webp" alt="Rocche Rød">
-                <p>Rocche Rød</p>
-                <p>400 kr.</p>
-            </div>
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-3.webp" alt="Summerbird Collection 18">
+                </a>
 
-            <div>
-                <img src="imgs/laekkerier-14.webp" alt="Lava med olie">
-                <p>Lava m. Olie</p>
-                <p>129 kr.</p>
-            </div>
+                <div class="laek-product-info">
+                    <h3>Summerbird – Collection 18</h3>
+                    <p>269,00 kr.</p>
 
-            <div>
-                <img src="imgs/laekkerier-15.webp" alt="Duftpinde">
-                <p>Duftpinde</p>
-                <p>149 kr.</p>
-            </div>
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
 
-            <div id="lakrids">
-                <img src="imgs/laekkerier-16.webp" alt="AvisLakrids">
-                <p>AvisLakrids</p>
-                <p>49 kr.</p>
-            </div>
 
-            <div>
-                <img src="imgs/laekkerier-17.webp" alt="Lakridseriet">
-                <p>Lakridseriet</p>
-                <p>Fra 69 kr.</p>
-            </div>
 
-            <div>
-                <img src="imgs/laekkerier-18.webp" alt="Lakridseriet 5 stk">
-                <p>Lakridseriet 5 stk</p>
-                <p>345 kr.</p>
-            </div>
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-4.webp" alt="Summerbird Collection 27">
+                </a>
 
-            <div>
-                <img src="imgs/laekkerier-19.webp" alt="ChokoladeKaramel">
-                <p>ChokoladeKaramel</p>
-                <p>59 kr.</p>
-            </div>
+                <div class="laek-product-info">
+                    <h3>Summerbird – Collection 27</h3>
+                    <p>389,00 kr.</p>
 
-            <div>
-                <img src="imgs/laekkerier-20.webp" alt="Teddy">
-                <p>Teddy</p>
-                <p>169 kr.</p>
-            </div>
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
 
-            <div>
-                <img src="imgs/laekkerier-21.webp" alt="Teddy Party">
-                <p>Teddy Party</p>
-                <p>507 kr.</p>
-            </div>
 
-            <div>
-                <img src="imgs/laekkerier-22.webp" alt="Gavekurv 1">
-                <p>Gavekurv 1 – Rocche Rødvin, Valencia, Nordic Mix, Summerbird Amber sommerfugle</p>
-                <p>Pris</p>
-            </div>
 
-            <div>
-                <img src="imgs/laekkerier-23.webp" alt="Gavekurv 2">
-                <p>Gavekurv 2 – Pinot Noir, Markus Hvidvin, Summerbird 18 stk, Amsterdam, Berlin</p>
-                <p>Pris</p>
-            </div>
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-5.webp" alt="Summerbird Sommerfugle Amber">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Summerbird – Sommerfugle Amber 10</h3>
+                    <p>169,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-8.webp" alt="Chokoladekugler">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>10 X Chokolade Kugler</h3>
+                    <p>69,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card" id="vin">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-6.webp" alt="Champagne">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Champagne</h3>
+                    <p>400,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-7.webp" alt="Markus Rød">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Markus Rød</h3>
+                    <p>220,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card" id="gaver">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-13.webp" alt="Duftlys Lemon og Lime">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Duftlys Lemon &amp; Lime</h3>
+                    <p>139,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-9.webp" alt="Markus Hvid">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Markus Hvid</h3>
+                    <p>175,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-10.webp" alt="Rosé">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Rosé</h3>
+                    <p>175,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-11.webp" alt="Pinot Rød">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Pinot Rød</h3>
+                    <p>250,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-12.webp" alt="Rocche Rød">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Rocche Rød</h3>
+                    <p>400,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-14.webp" alt="Lava med olie">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Lava m. Olie</h3>
+                    <p>129,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-15.webp" alt="Duftpinde">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Duftpinde</h3>
+                    <p>149,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card" id="lakrids">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-16.webp" alt="AvisLakrids">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>AvisLakrids</h3>
+                    <p>49,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-17.webp" alt="Lakridseriet">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Lakridseriet</h3>
+                    <p>Fra 69,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-18.webp" alt="Lakridseriet 5 stk">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Lakridseriet 5 stk</h3>
+                    <p>345,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-19.webp" alt="ChokoladeKaramel">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>ChokoladeKaramel</h3>
+                    <p>59,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-20.webp" alt="Teddy">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Teddy</h3>
+                    <p>169,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-21.webp" alt="Teddy Party">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Teddy Party</h3>
+                    <p>507,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-23.webp" alt="Gavekurv 1">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Gavekurv 1</h3>
+                    <p>527,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+
+                <p class="laek-product-description">
+                    Rocche Rødvin, Valencia, Nordic Mix, Summerbird Amber sommerfugle
+                </p>
+            </article>
+
+
+
+            <article class="laek-product-card">
+                <a href="#" class="laek-product-image">
+                    <img src="imgs/laekkerier-22.webp" alt="Gavekurv 2">
+                </a>
+
+                <div class="laek-product-info">
+                    <h3>Gavekurv 2</h3>
+                    <p>832,00 kr.</p>
+
+                    <div class="laek-product-actions">
+                        <a href="#" aria-label="Læg i kurv">
+                            <img src="imgs/add_cart.svg" alt="Læg i kurv">
+                        </a>
+                        <a href="#" aria-label="Favoritter">
+                            <img src="imgs/fav_icon.svg" alt="Favoritter">
+                        </a>
+                    </div>
+                </div>
+
+                <p class="laek-product-description">
+                    Pinot Noir, Markus Hvidvin, Summerbird 18 stk, Amsterdam, Berlin
+                </p>
+            </article>
 
         </section>
 
-
-        <!-- INFO-->
+        <!-- INFO -->
 
         <section class="laek-info-grid">
 
             <h2>Information</h2>
 
             <div>
-                <img src="https://placehold.co/100x100" alt="Levering" class="laek-icon">
-                <p>Levering</p>
+                <img src="imgs/car-icon.svg" alt="Levering" class="laek-icon">
+                <p>Vi leverer dine lækkerier direkte til døren, så glæden nemt kan deles.</p>
             </div>
 
             <div>
-                <img src="https://placehold.co/100x100" alt="Kvalitet" class="laek-icon">
-                <p>Kvalitet</p>
+                <img src="imgs/box-icon.svg" alt="Indpakning" class="laek-icon">
+                <p>Vi pakker dine gaver og lækkerier med omtanke og kærlighed.</p>
             </div>
 
             <div>
-                <img src="https://placehold.co/100x100" alt="Gaveindpakning" class="laek-icon">
-                <p>Gaveindpakning</p>
+                <img src="imgs/kalender-icon.svg" alt="Bestilling" class="laek-icon">
+                <p>Bestil dine lækkerier i god tid, og vælg den dag, der passer dig.</p>
             </div>
 
             <div>
-                <img src="https://placehold.co/100x100" alt="Betaling" class="laek-icon">
-                <p>Betaling</p>
+                <img src="imgs/drop-icon.svg" alt="Besøg os" class="laek-icon">
+                <p>Besøg os, og oplev vores udvalg af lækre specialiteter og gaver.</p>
             </div>
 
             <div>
-                <img src="https://placehold.co/100x100" alt="Kontakt" class="laek-icon">
-                <p>Kontakt os</p>
+                <img src="imgs/cart-icon.svg" alt="Indkøbskurv" class="laek-icon">
+                <p>Find dine favoritter, læg dem i kurven, og bestil nemt online.</p>
             </div>
 
         </section>
 
     </main>
 
+    <!-- FOOTER -->
 
     <footer>
+
         <div>
             <h2>Kontakt os</h2>
+
             <ul>
-                <li><a
-                        href="https://www.google.com/maps/place/HagenUhre+ApS+HU-X+ApS/@55.6752047,12.5912655,17z/data=!3m1!4b1!4m6!3m5!1s0x465253a25f5cb6e5:0xc4efdd4136e71ba6!8m2!3d55.6752047!4d12.5938404!16s%2Fg%2F11l5qwfpnd?hl=da&entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D">Adresse:
-                        Wilders PI. 9A, 1403 København</a></li>
+                <li>
+                    <a href="https://www.google.com/maps/place/HagenUhre+ApS+HU-X+ApS/@55.6752047,12.5912655,17z">
+                        Adresse: Wilders Pl. 9A, 1403 København
+                    </a>
+                </li>
+
                 <li>Telefon:(+45) 27 21 33 00</li>
-                <li><a href="#">Email: info@hagenuhre.com</a></li>
+
+                <li>
+                    <a href="mailto:info@hagenuhre.com">
+                        Email: info@hagenuhre.com
+                    </a>
+                </li>
             </ul>
         </div>
 
         <div>
             <h2>Følg os</h2>
+
             <ul>
-                <li><a href="https://www.facebook.com/hagenuhre">Facebook</a></li>
-                <li><a href="https://www.instagram.com/hagenuhre/">Instagram</a></li>
+                <li>
+                    <a href="https://www.facebook.com/hagenuhre">Facebook</a>
+                </li>
+
+                <li>
+                    <a href="https://www.instagram.com/hagenuhre/">Instagram</a>
+                </li>
             </ul>
         </div>
 
         <div>
             <h2>Ved bestilling</h2>
+
             <ul>
                 <li><a href="#">Betalings muligheder</a></li>
             </ul>
 
             <div class="payment_icons">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
-                <img src="https://placehold.co/75x50" alt="kort" class="card">
+                <img src="imgs/visa.webp" alt="Visa" class="card">
+                <img src="imgs/master.webp" alt="Mastercard" class="card">
+                <img src="imgs/visa-e.webp" alt="Visa Electron" class="card">
+                <img src="imgs/maestro.webp" alt="Maestro" class="card">
+                <img src="imgs/dk.webp" alt="Dankort" class="card">
             </div>
 
             <ul>
@@ -279,6 +664,7 @@
             </ul>
 
         </div>
+
     </footer>
 
 </body>
